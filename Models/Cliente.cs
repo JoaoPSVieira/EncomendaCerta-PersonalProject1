@@ -1,13 +1,13 @@
 ﻿namespace Order_Manager_API.Models
 {
-    public class Cliente
+    public class Client
     {
-        private string Nome { get; set; }
+        private string Name { get; set; }
         private string Email { get; set; }
         
-        public Cliente(string nome, string email)
+        public Client(string name, string email)
         {
-            this.Nome = nome;
+            this.Name = name;
             this.Email = email;
         }
     }

@@ -4,14 +4,14 @@ namespace Order_Manager_API.Models
 {
     public class Order
     {
-        private Client Customer { get; set; }
-        private string Address { get; set; }
-        private string ID { get; set; }
-        private string OrderNumber { get; set; }
-        private Status CurrentStatus { get; set; }
-        private float Total {  get; set; }
-        private DateTime CreatedAt { get; set; }
-        private List<Product> Products { get; set; } 
+        public Client Customer { get; private set; }
+        public string Address { get; private set; }
+        public string ID { get; private set; }
+        public string OrderNumber { get; private set; }
+        public Status CurrentStatus { get; private set; }
+        public float Total {  get; private set; }
+        public DateTime CreatedAt { get; private set; }
+        public List<Product> Products { get; private set; } 
 
         public Order(Client client, string address, List<Product> products) 
         {

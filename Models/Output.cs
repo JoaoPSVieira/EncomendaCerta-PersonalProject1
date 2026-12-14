@@ -1,12 +1,10 @@
-﻿using System.Runtime.CompilerServices;
-
-namespace Order_Manager_API.Models
+﻿namespace Order_Manager_API.Models
 {
     public class Output
     {
-        private int Code { get; set; }
-        private string? Message { get; set; }
-        private string? Body { get; set; }
+        public int Code { get; private set; }
+        public string? Message { get; private set; }
+        public string? Body { get; private set; }
 
         public Output (OutputDefinition definition, string? body)
         {

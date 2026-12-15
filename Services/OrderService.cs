@@ -6,7 +6,7 @@ namespace Order_Manager_API.Services
     {
         public float CalculateTotalPrice(Order order)
         {
-            List<Product> product = GetProducts(order);
+            List<Product> product = order.GetProducts();
             float total = 0;
 
             foreach (Product productItem in product)
@@ -16,14 +16,5 @@ namespace Order_Manager_API.Services
 
             return total;
         }
-
-        // Auxiliary Methods
-        
-        private List<Product> GetProducts(Order order)
-        {
-            return order.Products;
-        }
-
-        // Gerar Número encomenda
     }
 }

@@ -20,6 +20,13 @@ namespace Order_Manager_API.Models
             this.Products = products;
         }
 
+        // Getters
+        public List<Product> GetProducts()
+        {
+            return this.Products;
+        }
+
+        // Setters
         public void SetStatus(Status newStatus)
         {
             this.CurrentStatus = newStatus;

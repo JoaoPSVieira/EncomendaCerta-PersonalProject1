@@ -19,5 +19,9 @@ namespace Order_Manager_API.Models
             this.Address = address;
             this.Products = products;
         }
-    }
+
+        public void SetStatus(Status newStatus)
+        {
+            this.CurrentStatus = newStatus;
+        }
 }

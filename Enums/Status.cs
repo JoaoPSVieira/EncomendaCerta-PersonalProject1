@@ -1,6 +1,6 @@
 ﻿namespace Order_Manager_API.Enums
 {
-    enum Status
+    public enum Status
     {
         Pending,
         Paid,
